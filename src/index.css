@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --panel: #f1f5f9;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --input: #ffffff;
+  --shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+  --accent: #3b82f6;
+  --accent2: #06b6d4;
+}
+
+.dark {
+  color-scheme: dark;
+  --bg: #0a0d14;
+  --surface: #111827;
+  --panel: #0f172a;
+  --card: #131c2e;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --border: #1e293b;
+  --input: #0f172a;
+  --shadow: 0 20px 60px rgba(0, 0, 0, 0.22);
+  --accent: #3b82f6;
+  --accent2: #06b6d4;
+}
+
+html {
+  font-family: 'DM Sans', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top right, rgba(59, 130, 246, 0.12), transparent 25%), var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Syne', sans-serif;
+  letter-spacing: -0.02em;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(59, 130, 246, 0.25);
+}
+
+.bg-page {
+  background-color: var(--bg);
+}
+
+.bg-surface {
+  background-color: var(--surface);
+}
+
+.bg-panel {
+  background-color: var(--panel);
+}
+
+.bg-card {
+  background-color: var(--card);
+}
+
+.text-body {
+  color: var(--text);
+}
+
+.text-muted {
+  color: var(--muted);
+}
+
+.border-panel {
+  border-color: var(--border);
+}
+
+.input-bg {
+  background-color: var(--input);
+}
+
+.shadow-card {
+  box-shadow: var(--shadow);
+}
+
+.bg-accent {
+  background-color: var(--accent);
+}
+
+.bg-accent2 {
+  background-color: var(--accent2);
+}
+
+.hover\:bg-accent2:hover {
+  background-color: var(--accent2);
+}
+
+.text-accent {
+  color: var(--accent);
+}
